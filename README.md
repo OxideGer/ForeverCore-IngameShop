@@ -38,13 +38,16 @@ An optional module for [ForeverCore](https://github.com/Karrz1/ForeverCore), a s
 
 ## What it needs
 
-- Core hooks from [pull request 675](https://github.com/Karrz1/ForeverCore/pull/675)
+- A ForeverCore source with the small core hooks of this module, until ForeverCore includes them: [ingame-shop](https://github.com/OxideGer/ForeverCore/tree/hooks/ingame-shop)
 
 ## Install
 
-The branch [dev-ForeverCore](https://github.com/OxideGer/ForeverCore/tree/dev-ForeverCore) already contains this module and everything it needs. With it, start at step 2.
+1. In your ForeverCore source folder, get the module:
 
-1. Copy `src`, `tests` and `sql` into your ForeverCore source folder
+   ```
+   git clone https://github.com/OxideGer/ForeverCore-IngameShop.git src/modules/IngameShop
+   ```
+
 2. Configure with the module and build the worldserver:
 
    ```
@@ -57,17 +60,17 @@ The branch [dev-ForeverCore](https://github.com/OxideGer/ForeverCore/tree/dev-Fo
    IngameShop.Enable = 1
    ```
 
-The module creates its own tables. The SQL file adds 42 example products and is optional.
+Copy the folder `sql` of this repository into the ForeverCore source, so the updater finds it. The module creates its own tables. The SQL file adds 42 example products and is optional.
 
 ## State
 
-Played on a beta server with the game client. Not tested: buying each example product, character transfer, and points from bosses, levels and achievements.
+Played on a beta server with the game client, as part of the core branch. This standalone version was started on a test server, not played yet. Not tested: buying each example product, character transfer, and points from bosses, levels and achievements.
 
 - The core's simple shop also shows the example products, but without their limits and discounts
 
 ## More details
 
-- [IngameShop](src/modules/IngameShop/README.md)
+- [IngameShop](docs/DETAILS.md)
 
 The notes in the module folders come from the ForeverCore source. Where they differ about testing, this page is newer.
 
