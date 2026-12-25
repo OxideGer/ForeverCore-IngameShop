@@ -39,6 +39,7 @@ An optional module for [ForeverCore](https://github.com/Karrz1/ForeverCore), a s
 ## What it needs
 
 - A ForeverCore source with the small core hooks of this module, until ForeverCore includes them: [ingame-shop](https://github.com/OxideGer/ForeverCore/tree/hooks/ingame-shop)
+- Optional for players: the client add-on [ForeverCore-Hub](https://github.com/OxideGer/ForeverCore-Hub), 0.3.0 beta or newer
 
 ## Install
 
@@ -64,7 +65,7 @@ Copy the folder `sql` of this repository into the ForeverCore source, so the upd
 
 ## State
 
-Played on a beta server with the game client, as part of the core branch. This standalone version was started on a test server, not played yet. Not tested: buying each example product, character transfer, and points from bosses, levels and achievements.
+Played on a beta server with the game client, as part of the core branch. This standalone version was started on a test server, not played yet. Not tested: buying each example product, character transfer, and points from bosses, levels and achievements. The tab in ForeverCore Hub was checked with a simulated client only.
 
 - The core's simple shop also shows the example products, but without their limits and discounts
 
