@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="images/forevercore-banner.png" alt="ForeverCore - Trade Prince's Treasures" width="860">
+
 # Trade Prince's Treasures
 
 **An in-game shop paid with points you earn by playing.**
